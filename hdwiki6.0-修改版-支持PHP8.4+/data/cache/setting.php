@@ -56,7 +56,7 @@ return array (
   'theme_name' => 'default',
   'lang_name' => 'zh',
   'auto_picture' => '0',
-  'checkcode' => '1',
+  'checkcode' => '3',
   'sandbox_id' => '',
   'logowidth' => '220px',
   'site_notice' => '本站是由<span style="color:#FF0000">1</span>位网民共同撰写的百科全书，目前已收录词条<span style="color:#FF0000"> 0</span>个',

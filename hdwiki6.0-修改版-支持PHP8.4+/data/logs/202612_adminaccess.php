@@ -2558,3 +2558,20 @@
 <?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:23	基本设置(网站管理)	admin_setting-base
 <?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:23	基本设置(网站管理)	admin_setting-base
 <?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:23		admin_setting-api
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:58	管理员登录（后台登录）	admin_main-login
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:58	管理员登录（后台登录）	admin_main-login
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:58	管理员登录（后台登录）	admin_main-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	管理员登录（后台登录）	admin_main-login
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	管理员登录（后台登录）	admin_main-login
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	管理员登录（后台登录）	admin_main-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	词条列表（管理词条）	admin_doc-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	用户列表（管理用户）	admin_user-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	分类管理列表（分类管理）	admin_category-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	搜索评论（后台管理评论）	admin_comment-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	基本设置(网站管理)	admin_setting-base
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	用户组列表（管理用户组）	admin_usergroup-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	模板编辑	admin_theme-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	导航模块	admin_nav-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	关键词过滤(词语过滤)	admin_word-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59		admin_dbcheck-default
+<?php exit;?>	admin	超级管理员	127.0.0.1	2026-12-7 09:59	基本概况统计(后台统计)	admin_statistics-stand
