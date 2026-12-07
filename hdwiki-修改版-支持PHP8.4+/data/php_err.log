@@ -1,0 +1,322 @@
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  file::getfileinfo(): Optional parameter $forceget declared before required parameter $fileinfo is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php on line 269
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  template::setlang(): Optional parameter $langtype declared before required parameter $filename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\lib\template.class.php on line 27
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::get_list(): Optional parameter $type declared before required parameter $letter is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 458
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $start declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $limit declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $cid declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $title declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $author declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $starttime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc(): Optional parameter $endtime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 809
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc_num(): Optional parameter $cid declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 895
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc_num(): Optional parameter $title declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 895
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc_num(): Optional parameter $author declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 895
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc_num(): Optional parameter $starttime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 895
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_doc_num(): Optional parameter $endtime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 895
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $start declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $limit declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $cid declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $title declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $author declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $starttime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition(): Optional parameter $endtime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1278
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition_num(): Optional parameter $cid declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1364
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition_num(): Optional parameter $title declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1364
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition_num(): Optional parameter $author declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1364
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition_num(): Optional parameter $starttime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1364
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  docmodel::search_edition_num(): Optional parameter $endtime declared before required parameter $typename is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1364
+[01-Dec-2026 04:28:28 UTC] PHP Warning:  Trying to access array offset on null in D:\phpstudy_pro\WWW\hdwiki\model\global.class.php on line 48
+[01-Dec-2026 04:28:28 UTC] PHP Warning:  Trying to access array offset on null in D:\phpstudy_pro\WWW\hdwiki\model\global.class.php on line 49
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  str_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in D:\phpstudy_pro\WWW\hdwiki\model\global.class.php on line 49
+[01-Dec-2026 04:28:28 UTC] PHP Deprecated:  usermodel::space(): Optional parameter $type declared before required parameter $limit is implicitly treated as a required parameter in D:\phpstudy_pro\WWW\hdwiki\model\user.class.php on line 368
+[01-Dec-2026 04:28:28 UTC] PHP Warning:  Trying to access array offset on null in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php on line 93
+[01-Dec-2026 04:28:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php:174
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\pms.php(137): pmsmodel->get_totalpms()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dobox()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php on line 174
+[01-Dec-2026 04:28:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_real_escape_string() in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php:174
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\pms.php(137): pmsmodel->get_totalpms()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dobox()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php on line 174
+[01-Dec-2026 04:32:46 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in D:\phpstudy_pro\WWW\hdwiki\control\admin_comment.php:28
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_comment.php(17): control->dosearch()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodefault()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_comment.php on line 28
+[01-Dec-2026 04:32:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ftpmodel::setError() in D:\phpstudy_pro\WWW\hdwiki\model\ftp.class.php:46
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_fileftpmanage.php(29): ftpmodel->ftp()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodefault()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\ftp.class.php on line 46
+[01-Dec-2026 04:32:59 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "name" in D:\phpstudy_pro\WWW\hdwiki\data\view\admin_hotsearch.tpl.php:18
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\template.class.php(40): include()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_hotsearch.php(16): template->display()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodefault()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\data\view\admin_hotsearch.tpl.php on line 18
+[01-Dec-2026 04:32:59 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function base::multi(), 3 passed in D:\phpstudy_pro\WWW\hdwiki\control\admin_navmodel.php on line 19 and at least 4 expected in D:\phpstudy_pro\WWW\hdwiki\model\base.class.php:411
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_navmodel.php(19): base->multi()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodefault()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\base.class.php on line 411
+[01-Dec-2026 04:41:33 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string - int in D:\phpstudy_pro\WWW\hdwiki\control\pms.php:136
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dobox()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\pms.php on line 136
+[01-Dec-2026 04:41:33 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string - int in D:\phpstudy_pro\WWW\hdwiki\control\pms.php:136
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dobox()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\pms.php on line 136
+[01-Dec-2026 04:49:23 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_channel.php:75
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doremove()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_channel.php on line 75
+[01-Dec-2026 04:49:23 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "mb_convert_encoding" in D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php:194
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_db.php(316): file::downloadfile()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodownloadfile()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php on line 194
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php:680
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php(680): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_doc.php(60): docmodel->audit_doc()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doaudit()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 680
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php:33
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php(33): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php(576): docmodel->get_doc_by_ids()
+#2 D:\phpstudy_pro\WWW\hdwiki\control\admin_doc.php(73): docmodel->set_focus_doc()
+#3 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dorecommend()
+#4 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#5 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 33
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php:638
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php(638): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_doc.php(91): docmodel->lock()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dolock()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 638
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught ValueError: Path must not be empty in D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php:62
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php(62): readfile()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_filemanager.php(175): filemanagermodel->file_down()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodown()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php on line 62
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_focus.php:47
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doreorder()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_focus.php on line 47
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_friendlink.php:69
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doremove()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_friendlink.php on line 69
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #2 ($array) must be of type ?array, string given in D:\phpstudy_pro\WWW\hdwiki\model\gift.class.php:107
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\gift.class.php(107): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php(125): giftmodel->remove()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doremove()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\gift.class.php on line 107
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\model\attachment.class.php:257
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\attachment.class.php(257): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_image.php(59): attachmentmodel->editimage()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doeditimage()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\attachment.class.php on line 257
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught Error: Non-static method template::setlang() cannot be called statically in D:\phpstudy_pro\WWW\hdwiki\control\admin_language.php:59
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doeditlang()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_language.php on line 59
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Cannot redeclare class XMLParser in D:\phpstudy_pro\WWW\hdwiki\lib\xmlparser.class.php on line 29
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "GBK" in D:\phpstudy_pro\WWW\hdwiki\control\comment.php:206
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doreport()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\comment.php on line 206
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in D:\phpstudy_pro\WWW\hdwiki\control\doc.php:1074
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodelsave()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\doc.php on line 1074
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in D:\phpstudy_pro\WWW\hdwiki\control\pms.php:180
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doremove()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\pms.php on line 180
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function control::docheck(), 0 passed in D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php on line 129 and at least 4 expected in D:\phpstudy_pro\WWW\hdwiki\control\user.php:196
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->docheck()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\user.php on line 196
+[01-Dec-2026 04:49:24 UTC] PHP Fatal error:  Uncaught ValueError: mt_rand(): Argument #2 ($max) must be greater than or equal to argument #1 ($min) in D:\phpstudy_pro\WWW\hdwiki\lib\util.class.php:23
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\util.class.php(23): mt_rand()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\user.php(543): util::random()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->docode()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\util.class.php on line 23
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught Error: [] operator not supported for strings in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php:120
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\pms.php(149): pmsmodel->get_box()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\pms.php(18): control->dobox()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodefault()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\pms.class.php on line 120
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php:1126
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php(1126): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_doc.php(82): docmodel->remove_focus()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->docancelrecommend()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\doc.class.php on line 1126
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php:135
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php(135): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doavailable()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php on line 135
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught TypeError: implode(): If argument #1 ($separator) is of type string, argument #2 ($array) must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php:242
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php(242): implode()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doverify()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_gift.php on line 242
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught TypeError: array_merge(): Argument #1 must be of type array, null given in D:\phpstudy_pro\WWW\hdwiki\control\admin_language.php:63
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\admin_language.php(63): array_merge()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doeditlang()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_language.php on line 63
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught Error: Cannot directly construct XMLParser, use xml_parser_create() or xml_parser_create_ns() instead in D:\phpstudy_pro\WWW\hdwiki\control\admin_main.php:23
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doupdate()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_main.php on line 23
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php:216
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php(216): fclose()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_db.php(316): file::downloadfile()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodownloadfile()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\file.class.php on line 216
+[01-Dec-2026 04:57:50 UTC] PHP Fatal error:  Uncaught ValueError: Path must not be empty in D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php:62
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php(62): readfile()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_filemanager.php(175): filemanagermodel->file_down()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dodown()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\filemanager.class.php on line 62
+[01-Dec-2026 05:20:34 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in D:\phpstudy_pro\WWW\hdwiki\lib\sendmail.inc.php:18
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(98): include_once()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(76): mailmodel->send_one_mail()
+#2 [internal function]: mailmodel->_send()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\sendmail.inc.php on line 18
+[01-Dec-2026 05:20:34 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in D:\phpstudy_pro\WWW\hdwiki\lib\sendmail.inc.php:18
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(98): include_once()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(76): mailmodel->send_one_mail()
+#2 [internal function]: mailmodel->_send()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\sendmail.inc.php on line 18
+[01-Dec-2026 05:20:34 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in D:\phpstudy_pro\WWW\hdwiki\lib\hddb.class.php:150
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\hddb.class.php(150): mysqli_query()
+#1 D:\phpstudy_pro\WWW\hdwiki\lib\hddb.class.php(124): hddb->query()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(106): hddb->fetch_first()
+#3 D:\phpstudy_pro\WWW\hdwiki\model\mail.class.php(70): mailmodel->_get_mail()
+#4 [internal function]: mailmodel->_send()
+#5 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\lib\hddb.class.php on line 150
+[01-Dec-2026 05:25:24 UTC] PHP Parse error:  Unmatched '}' in D:\phpstudy_pro\WWW\hdwiki\data\view\header.tpl.php on line 128
+[01-Dec-2026 05:25:24 UTC] PHP Parse error:  Unmatched '}' in D:\phpstudy_pro\WWW\hdwiki\data\view\header.tpl.php on line 128
+[01-Dec-2026 06:21:13 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "watermarkstatus" in D:\phpstudy_pro\WWW\hdwiki\control\admin_setting.php:531
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dopreview()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\admin_setting.php on line 531
+[01-Dec-2026 06:21:13 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "uid" in D:\phpstudy_pro\WWW\hdwiki\data\view\admin_stand.tpl.php:15
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\template.class.php(40): include()
+#1 D:\phpstudy_pro\WWW\hdwiki\control\admin_statistics.php(60): template->display()
+#2 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dostand()
+#3 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#4 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\data\view\admin_stand.tpl.php on line 15
+[01-Dec-2026 06:22:53 UTC] PHP Parse error:  syntax error, unexpected token ".", expecting "]" in D:\phpstudy_pro\WWW\hdwiki\data\view\index.tpl.php on line 247
+[01-Dec-2026 06:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "string" not found in D:\phpstudy_pro\WWW\hdwiki\data\view\viewdoc.tpl.php:31
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\lib\template.class.php(40): include()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\block.class.php(54): template->display()
+#2 D:\phpstudy_pro\WWW\hdwiki\control\doc.php(196): blockmodel->view()
+#3 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->doview()
+#4 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#5 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\data\view\viewdoc.tpl.php on line 31
+[01-Dec-2026 06:55:44 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: int - string in D:\phpstudy_pro\WWW\hdwiki\model\search.class.php:52
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\control\search.php(124): searchmodel->join_sql()
+#1 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dofulltext()
+#2 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#3 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\model\search.class.php on line 52
+[01-Dec-2026 07:00:20 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "keyword" in D:\phpstudy_pro\WWW\hdwiki\control\search.php:135
+Stack trace:
+#0 D:\phpstudy_pro\WWW\hdwiki\model\hdwiki.class.php(129): control->dofulltext()
+#1 D:\phpstudy_pro\WWW\hdwiki\index_dbg.php(23): hdwiki->run()
+#2 {main}
+  thrown in D:\phpstudy_pro\WWW\hdwiki\control\search.php on line 135
+[01-Dec-2026 07:13:33 UTC] PHP Parse error:  Unmatched '}' in D:\phpstudy_pro\WWW\hdwiki\data\view\header.tpl.php on line 128

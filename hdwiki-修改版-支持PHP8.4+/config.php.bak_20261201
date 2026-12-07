@@ -1,0 +1,15 @@
+<?php
+if(!defined('IN_HDWIKI')) {
+	exit('Access Denied');
+}
+// PHP 8.4 测试配置 - 自动生成，请勿用于生产环境
+define('DB_HOST', '127.0.0.1');
+define('DB_USER', 'root');
+define('DB_PW', 'root');
+define('DB_NAME', 'hdwiki_test');
+define('DB_CHARSET', 'utf8');
+define('DB_CONNECT', '0');
+define('DB_TABLEPRE', 'wiki_');
+define('WIKI_CHARSET', 'UTF-8');
+define('WIKI_URL', 'http://127.0.0.1:8899/');
+define('WIKI_DIR', '');
