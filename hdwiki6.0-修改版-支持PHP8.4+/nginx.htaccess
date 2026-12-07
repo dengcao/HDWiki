@@ -1,6 +1,0 @@
-# HDWiki 词条短链接伪静态
-# 将 /wiki-35 重写为 /index.php?doc-view-35
-# 仅作用于「纯数字」的词条详情页，其他页面 URL 保持不变
-# 注意：本文件被 include 在 location / {} 内部，只能写 rewrite / if 等指令，不能嵌套 location
-
-rewrite ^/wiki-([0-9]+)/?$ /index.php?doc-view-$1 last;
